@@ -1,31 +1,20 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Uptime monitoring and the status page, run by Upptime (https://upptime.js.org)
+owner: jessicavelo
+repo: tribe-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Tribe website
+    url: https://tribenetwork.app
+  - name: Sign-in and card scanning
+    url: https://tribenetwork.app/api/health
+
+assignees:
+  - jessicavelo
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
-  navbar:
-    - title: Status
-      href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+  cname: status.tribenetwork.app
+  logoUrl: https://tribenetwork.app/logo-192.png
+  favicon: https://tribenetwork.app/logo-192.png
+  name: Tribe status
+  introTitle: "Tribe status"
+  introMessage: Whether Tribe is up right now. Questions? support@tribenetwork.app
